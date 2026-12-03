@@ -63,9 +63,7 @@
 - **Daily cost**: 200,000 VND
 - **Results with 5+ matches**:
 
-| date       | result                     | predicted              |
-|:-----------|:---------------------------|:-----------------------|
-| 2023-12-12 | [6, 7, 16, 21, 34, 50, 31] | [7, 6, 50, 31, 34, 16] |
+No significant matches found in backtest period.
 
 
 
