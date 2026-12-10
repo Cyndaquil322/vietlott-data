@@ -63,9 +63,7 @@
 - **Daily cost**: 200,000 VND
 - **Results with 5+ matches**:
 
-| date       | result                      | predicted               |
-|:-----------|:----------------------------|:------------------------|
-| 2024-09-28 | [2, 11, 13, 32, 41, 48, 15] | [13, 32, 41, 17, 48, 2] |
+No significant matches found in backtest period.
 
 
 
