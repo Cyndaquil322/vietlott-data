@@ -63,7 +63,9 @@
 - **Daily cost**: 200,000 VND
 - **Results with 5+ matches**:
 
-No significant matches found in backtest period.
+| date       | result                      | predicted               |
+|:-----------|:----------------------------|:------------------------|
+| 2025-09-04 | [9, 19, 23, 42, 49, 53, 40] | [40, 42, 5, 49, 23, 19] |
 
 
 
